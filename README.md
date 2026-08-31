@@ -49,7 +49,7 @@ The system ingests continuous high-frequency telemetry across 5 core civic domai
 
 ```
                                   ┌───────────────────────────────┐
-                                  │   Simulated IoT Telemetry     │
+                                  │         IoT Telemetry         │
                                   │ (Traffic, Energy, Safety,...) │
                                   └───────────────┬───────────────┘
                                                   │
